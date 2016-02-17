@@ -8,7 +8,8 @@ Per provare Linkoln è sufficiente scaricare la libreria Java *ittig-linkoln.jar
 
 ### Uso da linea di comando
 Nella modalità di esecuzione da linea di comando, Linkoln offre la possibilità di analizzare un file in formato testo piatto (*txt*) e restituisce sullo standard output il testo originale marcato con i tag *html* verso i risolutori *normattiva* e *eur-lex* in corrispondenza dei riferimenti normativi nazionali ed europei identificati.
-L'utilizzo da linea di comando sarà quindi:
+
+Esempio di utilizzo da linea di comando:
 
 `java -jar ittig-linkoln.jar input_file.txt`
 
@@ -24,3 +25,22 @@ La API di Linkoln fornisce i metodi per:
 - comporre e richiedere gli identificatori dei riferimenti normativi nei formati *urn:nir* e *celex*;
 - possibilità di impostare o correggere manualmente i singoli campi di un LegalRif;
 - possibilità di supervisionare e confermare i riferimenti normativi trovati nel testo.
+
+Esempio di utilizzo della API:
+
+`
+String text = "ai sensi dell'art. 27 del D.P.R. n. 600 del 1973";
+
+Linkoln linkoln = new Linkoln();
+linkoln.setInputText(text);
+linkoln.run();
+
+System.out.println( linkoln.getHrefText() );
+
+for(LegalRef ref : refs) {
+	
+	System.out.println("...");
+}
+`
+
+
