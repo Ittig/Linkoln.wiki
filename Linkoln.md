@@ -17,8 +17,8 @@ La API di *Linkoln* fornisce i metodi per:
 - impostare un oggetto *File* come input;
 - passare metadati dell'input testuale;
 - impostare dei vincoli sui tipi di riferimenti da estrarre;
-- ottenere il testo orginale marcato con i *tag html* verso i risolutori *normattiva* ed *eur-lex*;
-- ottenere il testo originale marcato con dei *tag span* a cui sono associati gli oggetti *LegalRef*;
+- ottenere il testo orginale marcato con tag *html* verso i risolutori *normattiva* ed *eur-lex*;
+- ottenere il testo originale marcato con tag *span* a cui sono associati gli oggetti *LegalRef*;
 - ottenere i singoli oggetti *LegalRef* relativi ai riferimenti identificati;
 - comporre e richiedere gli identificatori dei riferimenti normativi nei formati *urn:nir* e *celex*;
 - impostare o correggere manualmente i singoli campi di un *LegalRef*;
