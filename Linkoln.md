@@ -15,7 +15,7 @@ Esempio di utilizzo da linea di comando:
 La API di Linkoln fornisce i metodi per:
 - impostare un oggetto String come input;
 - impostare un oggetto File come input;
-- aggiungere metadati del documento citante;
+- passare metadati dell'input testuale;
 - impostare dei vincoli sui tipi di citazioni da estrarre;
 - ottenere il testo orginale marcato con i tag html verso i risolutori *normattiva* ed *eur-lex*;
 - ottenere il testo con dei segnaposto di tipo <span> a cui sono associati gli oggetti LegalRef;
