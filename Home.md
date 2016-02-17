@@ -18,8 +18,9 @@ La API di Linkoln fornisce i metodi per:
 - impostare un oggetto File come input;
 - aggiungere metadati del documento citante;
 - impostare dei vincoli sui tipi di citazioni da estrarre;
-- ottenere il testo orginale marcato con i tag html verso i risoluti urn:nir e celex;
-- ottenere i singoli oggetti LegalRef relativi ai riferimenti identificati;
+- ottenere il testo orginale marcato con i tag html verso i risolutori *normattiva* ed *eur-lex*;
 - ottenere il testo con dei segnaposto di tipo <span> a cui sono associati gli oggetti LegalRef;
-- possibilità di impostare o correggere manualmente i singoli campi che compongono l'identificatore di un LegalRif;
-- possibilità di supervisionare manualmente e confermare in modo definitivo i riferimenti normativi trovati nel testo.
+- ottenere i singoli oggetti LegalRef relativi ai riferimenti identificati;
+- comporre e richiedere gli identificatori dei riferimenti normativi nei formati *urn:nir* e *celex*;
+- possibilità di impostare o correggere manualmente i singoli campi di un LegalRif;
+- possibilità di supervisionare e confermare i riferimenti normativi trovati nel testo.
