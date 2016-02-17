@@ -28,17 +28,19 @@ La API di Linkoln fornisce i metodi per:
 
 Esempio di utilizzo della API:
 
-`String text = "ai sensi dell'art. 27 del D.P.R. n. 600 del 1973";
+`
+	String text = "ai sensi dell'art. 27 del D.P.R. n. 600 del 1973";
 
-Linkoln linkoln = new Linkoln();
-linkoln.setInputText(text);
-linkoln.run();
+	Linkoln linkoln = new Linkoln();
+	linkoln.setInputText(text);
+	linkoln.run();
 
-System.out.println( linkoln.getHrefText() );
+	System.out.println( linkoln.getHrefText() );
 
-for(LegalRef ref : refs) {
-	
-	System.out.println("...");
-}`
+	for(LegalRef ref : refs) {
+	    System.out.println("...");
+	}
+
+`
 
 
