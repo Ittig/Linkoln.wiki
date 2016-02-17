@@ -28,7 +28,7 @@ La API di Linkoln fornisce i metodi per:
 
 Esempio di utilizzo della API:
 
-`
+
 	String text = "ai sensi dell'art. 27 del D.P.R. n. 600 del 1973";
 
 	Linkoln linkoln = new Linkoln();
@@ -41,6 +41,6 @@ Esempio di utilizzo della API:
 	    System.out.println("...");
 	}
 
-`
+
 
 
