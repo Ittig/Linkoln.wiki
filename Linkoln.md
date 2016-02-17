@@ -12,16 +12,16 @@ Esempio di utilizzo da linea di comando:
 `java -jar ittig-linkoln.jar input_file.txt`
 
 ### Utilizzo tramite API
-La API di Linkoln fornisce i metodi per:
-- impostare un oggetto String come input;
-- impostare un oggetto File come input;
+La API di *Linkoln* fornisce i metodi per:
+- impostare un oggetto *String* come input;
+- impostare un oggetto *File* come input;
 - passare metadati dell'input testuale;
 - impostare dei vincoli sui tipi di citazioni da estrarre;
-- ottenere il testo orginale marcato con i tag html verso i risolutori *normattiva* ed *eur-lex*;
-- ottenere il testo con dei segnaposto di tipo <span> a cui sono associati gli oggetti LegalRef;
-- ottenere i singoli oggetti LegalRef relativi ai riferimenti identificati;
+- ottenere il testo orginale marcato con i *tag html* verso i risolutori *normattiva* ed *eur-lex*;
+- ottenere il testo con dei segnaposto di tipo *<span>* a cui sono associati gli oggetti *LegalRef*;
+- ottenere i singoli oggetti *LegalRef* relativi ai riferimenti identificati;
 - comporre e richiedere gli identificatori dei riferimenti normativi nei formati *urn:nir* e *celex*;
-- possibilità di impostare o correggere manualmente i singoli campi di un LegalRif;
+- possibilità di impostare o correggere manualmente i singoli campi di un *LegalRef*;
 - possibilità di supervisionare e confermare i riferimenti normativi trovati nel testo.
 
 Esempio di utilizzo della API:
