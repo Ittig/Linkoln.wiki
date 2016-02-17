@@ -42,17 +42,17 @@ Esempio di utilizzo della API:
 	}
 
 
-## La classe Linkoln
+## La classe *Linkoln*
 Un oggetto di questa classe rappresenta un'istanza di esecuzione dell'analizzatore di riferimenti normativi su uno specifico input testuale.
 
 
-## La classe LegalRef
+## La classe *LegalRef*
 La classe astratta *LegalRef* rappresenta generici riferimenti normativi relativi ad una citazione testuale. Le classi *ItLegalRef* ed *EuLegalRef* estendono *LegalRef*.
 
-### ItLegalRef
+### *ItLegalRef*
 Rappresenta un riferimento normativo nazionale, ovvero un riferimento ad un documento emanato da un'autorità italiana. 
 
-### EuLegalRef
+### *EuLegalRef*
 Rappresenta un riferimento normativo europeo, ovvero un riferimento ad un documento emanato da un'autorità dell'Unione Europea. 
 
 
