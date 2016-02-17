@@ -21,8 +21,8 @@ La API di *Linkoln* fornisce i metodi per:
 - ottenere il testo con dei segnaposto di tipo *<span>* a cui sono associati gli oggetti *LegalRef*;
 - ottenere i singoli oggetti *LegalRef* relativi ai riferimenti identificati;
 - comporre e richiedere gli identificatori dei riferimenti normativi nei formati *urn:nir* e *celex*;
-- possibilità di impostare o correggere manualmente i singoli campi di un *LegalRef*;
-- possibilità di supervisionare e confermare i riferimenti normativi trovati nel testo.
+- impostare o correggere manualmente i singoli campi di un *LegalRef*;
+- supervisionare e confermare i riferimenti normativi trovati nel testo.
 
 Esempio di utilizzo della API:
 
