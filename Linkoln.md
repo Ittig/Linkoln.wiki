@@ -1,4 +1,4 @@
-**Linkoln** nasce nell'ambito di un progetto promosso e finanziato nel 2015 dal Servizio Informatica del Senato della Repubblica e realizzato dall'Istituto di Teoria e Tecniche dell'Informazione Giuridica del CNR (ITTIG), finalizzato allo sviluppo di uno strumento per l'estrazione automatica di riferimenti normativi nazionali ed europei dai testi legislativi italiani.
+*Linkoln* nasce nell'ambito di un progetto promosso e finanziato nel 2015 dal Servizio Informatica del Senato della Repubblica e realizzato dall'Istituto di Teoria e Tecniche dell'Informazione Giuridica del CNR (ITTIG), finalizzato allo sviluppo di uno strumento per l'estrazione automatica di riferimenti normativi nazionali ed europei dai testi legislativi italiani.
 
 Linkoln è un progetto open-source sviluppato in Java, rilasciato con licenza GPL ver. 3 e disponibile sotto forma di libreria *jar*. La libreria può essere facilmente integrata all'interno di *web applications* o in applicazioni *stand-alone*, oppure può essere utilizzata direttamente da linea di comando.
 
@@ -40,6 +40,22 @@ Esempio di utilizzo della API:
 	for(LegalRef ref : refs) {
 	    System.out.println("...");
 	}
+
+
+## La classe Linkoln
+Un oggetto di questa classe rappresenta un'istanza di esecuzione dell'analizzatore di riferimenti normativi su uno specifico input testuale.
+
+
+## La classe LegalRef
+La classe astratta *LegalRef* rappresenta generici riferimenti normativi relativi ad una citazione testuale. Le classi *ItLegalRef* ed *EuLegalRef* estendono *LegalRef*.
+
+### ItLegalRef
+Rappresenta un riferimento normativo nazionale, ovvero un riferimento ad un documento emanato da un'autorità italiana. 
+
+### EuLegalRef
+Rappresenta un riferimento normativo europeo, ovvero un riferimento ad un documento emanato da un'autorità dell'Unione Europea. 
+
+
 
 
 
