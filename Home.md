@@ -5,7 +5,7 @@
 Per provare *Linkoln* è sufficiente scaricare la libreria Java *ittig-linkoln.jar*. La libreria può essere utilizzata direttamente da linea di comando oppure integrata all'interno di un'applicazione Java (*web* o *stand-alone*), attraverso la *API* fornita.
 
 ### Esecuzione da linea di comando
-Nella modalità di esecuzione da linea di comando, Linkoln offre la possibilità di analizzare un file in formato testo piatto (*txt*) e restituisce sullo *standard output* il testo originale marcato con i *tag html* verso i risolutori *normattiva* ed *eur-lex* in corrispondenza dei riferimenti normativi nazionali ed europei identificati.
+Nella modalità di esecuzione da linea di comando, *Linkoln* offre la possibilità di analizzare un file in formato testo piatto (*txt*) e restituisce sullo *standard output* il testo originale marcato con i *tag html* verso i risolutori *normattiva* ed *eur-lex* in corrispondenza dei riferimenti normativi nazionali ed europei identificati.
 
 Esempio di utilizzo da linea di comando:
 
