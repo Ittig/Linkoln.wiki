@@ -2,3 +2,23 @@ Linkoln nasce nell'ambito di un progetto promosso e finanziato nel 2015 dal Serv
 
 Linkoln è un progetto open-source sviluppato in Java, rilasciato con licenza GPL ver. 3 e disponibile sotto forma di libreria jar. La libreria può essere facilmente integrata all'interno di web applications o in applicazioni stand-alone, oppure può essere utilizzata direttamente da linea di comando.
 
+## Getting started
+
+Per provare Linkoln è sufficiente scaricare la libreria Java ittig-linkoln.jar, che può essere utilizzata direttamente da linea di comando oppure integrata all'interno di un'applicazione Java, tramite la API fornita.
+
+### Uso da linea di comando
+Nella modalità di esecuzione da linea di comando, Linkoln offre la possibilità di analizzare un file in formato testo piatto (txt) e restituisce sullo standard output il testo originale marcato con i tag html verso i risolutori normattiva e eur-lex in corrispondenza dei riferimenti normativi nazionali ed europei identificati.
+L'utilizzo da linea di comando sarà quindi:
+java -jar ittig-linkoln.jar input_file.txt
+
+### Utilizzo tramite API
+La API di Linkoln mette a disposizione la possibilità di:
+- impostare un oggetto String come input;
+- impostare un oggetto File come input;
+- aggiungere metadati del documento citante;
+- impostare dei vincoli sui tipi di citazioni da estrarre;
+- ottenere il testo orginale marcato con i tag html verso i risoluti urn:nir e celex;
+- ottenere i singoli oggetti LegalRef relativi ai riferimenti identificati;
+- ottenere il testo con dei segnaposto di tipo <span> a cui sono associati gli oggetti LegalRef;
+- possibilità di impostare o correggere manualmente i singoli campi che compongono l'identificatore di un LegalRif;
+- possibilità di supervisionare manualmente e confermare in modo definitivo i riferimenti normativi trovati nel testo.
