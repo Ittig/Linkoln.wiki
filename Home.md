@@ -4,7 +4,7 @@ Linkoln è un progetto open-source sviluppato in Java, rilasciato con licenza GP
 
 ## Getting started
 
-Per provare Linkoln è sufficiente scaricare la libreria Java *ittig-linkoln.jar*, che può essere utilizzata direttamente da linea di comando oppure integrata all'interno di un'applicazione Java, tramite *API*.
+Per provare Linkoln è sufficiente scaricare la libreria *ittig-linkoln.jar*, che può essere utilizzata direttamente da linea di comando oppure integrata all'interno di un'applicazione Java, tramite *API*.
 
 ### Uso da linea di comando
 Nella modalità di esecuzione da linea di comando, Linkoln offre la possibilità di analizzare un file in formato testo piatto (*txt*) e restituisce sullo standard output il testo originale marcato con i tag *html* verso i risolutori *normattiva* e *eur-lex* in corrispondenza dei riferimenti normativi nazionali ed europei identificati.
