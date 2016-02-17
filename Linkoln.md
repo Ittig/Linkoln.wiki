@@ -35,8 +35,8 @@ Esempio di utilizzo della API:
 
 	System.out.println( linkoln.getHrefText() );
 
-	for(LegalRef ref : refs) {
-	    System.out.println("...");
+	for(LegalRef ref : linkoln.getRefs() ) {
+	    System.out.println( "identificatore del riferimento " + ref.getId() + ": " + ref.getCode() );
 	}
 
 
